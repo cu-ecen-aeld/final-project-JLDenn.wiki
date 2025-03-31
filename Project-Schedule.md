@@ -16,4 +16,5 @@ Please use these status icons for the status column:
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | ❌   | Justin | [Get Buildroot build running on RPi4 Hardware](https://github.com/cu-ecen-aeld/final-project-JLDenn/issues/1) |
+| Sprint 1     | :x:  | Justin | [Connect to BLE device](https://github.com/cu-ecen-aeld/final-project-JLDenn/issues/2)
 
