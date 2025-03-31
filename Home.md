@@ -20,7 +20,17 @@ The BLE scanner (Developed on the Blue Gecko dev board) will:<br>
 * Return to sleep.
 As a fallback, I can simulate the BLE scanner functionality using Silicon Labs SI Connect app, so if my scanner project in my other class doesn't end up working (I don't expect I'll have an issue with it, I am LOVING that class, and I'm doing very well), I can still validate the tool control Pi system by using an emulated scanner.
 
-This project will not directly include any other team's previous AESD project content, and will be started from essentially ground zero on that front. I plan to refer to previous project's use of BLE connections, but don't plan to copy anything directly from those projects. I will possibly be using the code I developed for assignment 6 (the aesdsocket application) to provied remote management of the tool inventories.
+# Target Build System
+I will be using Buildroot to develop a firmware image for a Raspberry Pi4.
+
+# Open Source Projects Use
+I plan to possibly use https://github.com/petzval/btferret for my Raspberry Pi BLE interface control
+
+# Previously Discussed Content
+* I will possibly be using the code I developed for assignment 6 (the aesdsocket application) to provied remote management of the tool inventories.
+* I will also make use of assignment 5's Buildroot configurations to build my image. 
+
+This project will not directly include any other team's previous AESD project content, and will be started from essentially ground zero on that front. I plan to refer to previous project's use of BLE connections, but don't plan to copy anything directly from those projects. 
 
 # Project Team:
 Justin Denning is the sole member of this developement team.
