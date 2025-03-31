@@ -43,4 +43,4 @@ Justin Denning is the sole member of this developement team.
 - The implementation code repo: <placeholder> 
 
 # Project Schedule:
-<placeholder> (no schedule has been created yet)
+[Project Schedule Wiki](https://github.com/cu-ecen-aeld/final-project-JLDenn/wiki/Project-Schedule)
