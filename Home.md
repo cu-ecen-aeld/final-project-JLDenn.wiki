@@ -20,7 +20,7 @@ The BLE scanner (Developed on the Blue Gecko dev board) will:<br>
 * Return to sleep.
 As a fallback, I can simulate the BLE scanner functionality using Silicon Labs SI Connect app, so if my scanner project in my other class doesn't end up working (I don't expect I'll have an issue with it, I am LOVING that class, and I'm doing very well), I can still validate the tool control Pi system by using an emulated scanner.
 
-![Tool Inventory Ctrl Diagram](https://github.com/user-attachments/assets/47343409-1352-442d-a415-f4824686ec71)
+![Tool Inventory Ctrl Diagram](https://github.com/user-attachments/assets/8ca16892-93a7-4931-b7dc-55c024a9b57c)
 
 
 # Target Build System
