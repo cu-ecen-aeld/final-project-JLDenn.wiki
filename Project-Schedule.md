@@ -15,5 +15,5 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | ❌   | Justin | [Get Buildroot build running on RPi4 Hardware](https://github.com/) |
+| Sprint 1     | ❌   | Justin | [Get Buildroot build running on RPi4 Hardware](https://github.com/cu-ecen-aeld/final-project-JLDenn/issues/1) |
 
