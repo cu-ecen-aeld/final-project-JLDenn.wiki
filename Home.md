@@ -30,18 +30,29 @@ I will be using Buildroot to develop a firmware image for a Raspberry Pi4.
 # Open Source Projects Use
 I plan to possibly use https://github.com/petzval/btferret for my Raspberry Pi BLE interface control
 
-# Previously Discussed Content
-* I will possibly be using the code I developed for assignment 6 (the aesdsocket application) to provied remote management of the tool inventories.
+# Previous Content
+* I will possibly be using the code I developed for assignment 6 (the aesdsocket application) to provide remote management of the tool inventories.
 * I will also make use of assignment 5's Buildroot configurations to build my image. 
 
-This project will not directly include any other team's previous AESD project content, and will be started from essentially ground zero on that front. I plan to refer to previous project's use of BLE connections, but don't plan to copy anything directly from those projects. 
+This project will not directly include any other previous team's AESD project content, and will be started from essentially ground zero on that front. I plan to refer to previous project's use of BLE connections, but don't plan to copy anything directly from those projects. 
+
+# New Content
+This project will require the development of a simple database type storage system that will allow state and content updates and searches so I can properly manage the inventory of the toolboxes. 
+
+# Shared Material
+I will be connecting this system to a Blue Gecko dev board where the QR Code tool scanner will be developed. This development effort is ongoing for my final project in my IoTEF class (ECEN5823)
 
 # Project Team:
 Justin Denning is the sole member of this developement team.
 
-# Project Repos:
-- The buildroot repo: (this repo)
-- The implementation code repo: <placeholder> 
+
+# Project Source Repos:
+- The buildroot repo: [Assignment 5 Repo](https://github.com/cu-ecen-aeld/assignment-5-JLDenn)
+- The implementation code repo: [this repo](https://github.com/cu-ecen-aeld/final-project-JLDenn)
 
 # Project Schedule:
 [Project Schedule Wiki](https://github.com/cu-ecen-aeld/final-project-JLDenn/wiki/Project-Schedule)
+
+# Blockers
+None
+
