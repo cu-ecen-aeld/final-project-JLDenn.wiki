@@ -22,6 +22,7 @@ As a fallback, I can simulate the BLE scanner functionality using Silicon Labs S
 
 ![Tool Inventory Ctrl Diagram](https://github.com/user-attachments/assets/8ca16892-93a7-4931-b7dc-55c024a9b57c)
 
+The management computer will connect to the Pi over Ethernet using, initially, a telnet connection (to the aesdsocket style application) to add/remove/edit tools in the database and provide BLE pairing control. I hope to include a web browser connection to perform the same as well. 
 
 # Target Build System
 I will be using Buildroot to develop a firmware image for a Raspberry Pi4.
