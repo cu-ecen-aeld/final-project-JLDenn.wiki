@@ -20,7 +20,8 @@ The BLE scanner (Developed on the Blue Gecko dev board) will:<br>
 * Return to sleep.
 As a fallback, I can simulate the BLE scanner functionality using Silicon Labs SI Connect app, so if my scanner project in my other class doesn't end up working (I don't expect I'll have an issue with it, I am LOVING that class, and I'm doing very well), I can still validate the tool control Pi system by using an emulated scanner.
 
-![Tool Inventory Ctrl Diagram](https://github.com/user-attachments/assets/8ca16892-93a7-4931-b7dc-55c024a9b57c)
+![Tool Inventory Ctrl Dia](https://github.com/user-attachments/assets/42814c99-388e-4fce-8c10-04a36049e6e9)
+
 
 The management computer will connect to the Pi over Ethernet using, initially, a telnet connection (to the aesdsocket style application) to add/remove/edit tools in the database and provide BLE pairing control. I hope to include a web browser connection to perform the same as well. 
 
