@@ -1,7 +1,7 @@
 # Project Overview
 I will be making a toolbox inventory system controller device using buildroot on a Raspberry Pi4. I'm building a Bluetooth LE QR code scanner in my IoTEF (ECEN 5823) class that will act as a toolbox mounted QR scanner to scan in/out tools with QR codes on them as they are replaced/removed from a toolbox. I see this system possibly being used in an aircraft maintenance hanger or auto mechanic shop where tool control is very important. 
 
-I plan to make the BLE central unit with a buildroot image running on the Pi4, where my application would be written in C and possibly using the btferret Bluetooth library (https://github.com/petzval/btferret), and would pair with the BLE QR code scanner and act as a local database that maintains the toolbox inventory internally and provides a user interface (likely a basic web page) to add/update/remove tools from the toolboxes. The eventual final concept being one Pi could connect to all of the toolboxes and maintain all of their inventories, and provide a central point to query for missing tools for all toolboxes.
+I plan to make the BLE central unit with a buildroot image running on the Pi4, where my application will make use of the Bluez project to pair with the BLE QR code scanner and act as a local database that maintains the toolbox inventory internally and provides a user interface (likely a basic web page) to add/update/remove tools from the toolboxes. The eventual final concept being one Pi could connect to all of the toolboxes and maintain all of their inventories, and provide a central point to query for missing tools for all toolboxes.
 
 The controller (Raspberry Pi4) will:
 * Initially connect and pair with the BLE scanner (this will require user interaction during initial bring-up with fresh firmware)
@@ -28,7 +28,7 @@ The management computer will connect to the Pi over Ethernet using, initially, a
 I will be using Buildroot to develop a firmware image for a Raspberry Pi4.
 
 # Open Source Projects Use
-I plan to possibly use https://github.com/petzval/btferret for my Raspberry Pi BLE interface control
+I plan to use the [Bluez Protocol Stack](https://www.bluez.org/) to help with the Raspberry Pi BLE interface to the scanner
 
 # Previous Content
 * I will possibly be using the code I developed for assignment 6 (the aesdsocket application) to provide remote management of the tool inventories.
@@ -40,10 +40,10 @@ This project will not directly include any other previous team's AESD project co
 This project will require the development of a simple database type storage system that will allow state and content updates and searches so I can properly manage the inventory of the toolboxes. 
 
 # Shared Material
-I will be connecting this system to a Blue Gecko dev board where the QR Code tool scanner will be developed. This development effort is ongoing for my final project in my IoTEF class (ECEN5823)
+I will be connecting my Pi4 to a Blue Gecko dev board where the QR Code tool scanner will be developed. This development effort is ongoing for my final project in my IoTEF class (ECEN5823)
 
 # Project Team:
-Justin Denning is the sole member of this developement team.
+Justin Denning is the sole member of this development team.
 
 
 # Project Source Repos:
@@ -54,5 +54,5 @@ Justin Denning is the sole member of this developement team.
 [Project Schedule Wiki](https://github.com/cu-ecen-aeld/final-project-JLDenn/wiki/Project-Schedule)
 
 # Blockers
-None
+Development on the Blue Gecko is currently on hold until I receive the I2C QR Code Scanners in the mail, which are due by 9 April.
 
