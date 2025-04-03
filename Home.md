@@ -1,7 +1,7 @@
 # Project Overview
 I will be making a toolbox inventory system controller device using buildroot on a Raspberry Pi4. I'm building a Bluetooth LE QR code scanner in my IoTEF (ECEN 5823) class that will act as a toolbox mounted QR scanner to scan in/out tools with QR codes on them as they are replaced/removed from a toolbox. I see this system possibly being used in an aircraft maintenance hanger or auto mechanic shop where tool control is very important. 
 
-I plan to make the BLE central unit with a buildroot image running on the Pi4, where my application will make use of the Bluez project to pair with the BLE QR code scanner and act as a local database that maintains the toolbox inventory internally and provides a user interface (likely a basic web page) to add/update/remove tools from the toolboxes. The eventual final concept being one Pi could connect to all of the toolboxes and maintain all of their inventories, and provide a central point to query for missing tools for all toolboxes.
+I plan to make the BLE central unit with a buildroot image running on the Pi4, where my application will make use of the Bluez project to pair with the BLE QR code scanner and the Pi will act as a local database that maintains the toolbox inventory internally and provides a user interface (likely a basic web page) to add/update/remove tools from the toolboxes. The eventual final concept being one Pi could connect to all of the toolboxes and maintain all of their inventories, and provide a central point to query for missing tools for all toolboxes.
 
 The controller (Raspberry Pi4) will:
 * Initially connect and pair with the BLE scanner (this will require user interaction during initial bring-up with fresh firmware)
