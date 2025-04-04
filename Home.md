@@ -37,7 +37,7 @@ I plan to use the [Bluez Protocol Stack](https://www.bluez.org/) to help with th
 * I will possibly be using the code I developed for assignment 6 (the aesdsocket application) to provide remote management of the tool inventories.
 * I will also make use of assignment 5's Buildroot configurations to build my image. 
 
-This project will not directly include any other previous team's AESD project content, and will be started from essentially ground zero on that front. I plan to refer to previous project's use of BLE connections, but don't plan to copy anything directly from those projects. 
+This project will not directly include any other previous team's AESD project content, and will be started from essentially ground zero on that front. I looked through other project's use of BLE, and their implementations didn't support what I'm trying to do.
 
 # New Content
 This project will require the development of a simple database type storage system that will allow state and content updates and searches so I can properly manage the inventory of the toolboxes. 
