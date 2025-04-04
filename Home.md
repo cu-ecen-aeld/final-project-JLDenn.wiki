@@ -31,7 +31,8 @@ The management computer will connect to the Pi over Ethernet using, initially, a
 I will be using Buildroot to develop a firmware image for a Raspberry Pi4.
 
 # Open Source Projects Use
-I plan to use the [Bluez Protocol Stack](https://www.bluez.org/) to help with the Raspberry Pi BLE interface to the scanner
+* I plan to use the [Bluez Protocol Stack](https://www.bluez.org/) to help with the Raspberry Pi BLE interface to the scanner
+* I plan to use uhttp web service as my web interface.
 
 # Previous Content
 * I will possibly be using the code I developed for assignment 6 (the aesdsocket application) to provide remote management of the tool inventories.
