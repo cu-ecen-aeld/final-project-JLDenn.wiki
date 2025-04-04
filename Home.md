@@ -40,7 +40,9 @@ I plan to use the [Bluez Protocol Stack](https://www.bluez.org/) to help with th
 This project will not directly include any other previous team's AESD project content, and will be started from essentially ground zero on that front. I looked through other project's use of BLE, and their implementations didn't support what I'm trying to do.
 
 # New Content
-This project will require the development of a simple database type storage system that will allow state and content updates and searches so I can properly manage the inventory of the toolboxes. 
+* This project will require the development of a simple database type storage system that will allow state and content updates and searches so I can properly manage the inventory of the toolboxes. 
+* It will also require a web server to provide a user interface for tool management.
+* I will need to develop bluetooth connect and pair logic
 
 # Shared Material
 I will be connecting my Pi4 to a Blue Gecko dev board where the QR Code tool scanner will be developed. This development effort is ongoing for my final project in my IoTEF class (ECEN5823)
