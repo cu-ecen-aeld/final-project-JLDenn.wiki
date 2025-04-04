@@ -18,7 +18,8 @@ The BLE scanner (Developed on the Blue Gecko dev board) will:
 * On scan, it will read the code and send an indication to the central (my Pi) with the toolbox ID, IN or OUT, and the tool code.
 * Display the feedback from the central with the total number of tools currently checked out of the toolbox.
 * Wait for another ~5 seconds for another tool scan
-* Return to sleep.<br>
+* Return to sleep.
+
 As a fallback, I can simulate the BLE scanner functionality using Silicon Labs SI Connect app, so if my scanner project in my other class doesn't end up working (I don't expect I'll have an issue with it, I am LOVING that class, and I'm doing very well), I can still validate the tool control Pi system by using an emulated scanner.
 
 ![Tool Inventory Ctrl Dia](https://github.com/user-attachments/assets/42814c99-388e-4fce-8c10-04a36049e6e9)
