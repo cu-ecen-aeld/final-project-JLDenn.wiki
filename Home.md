@@ -58,6 +58,9 @@ Justin Denning is the sole member of this development team.
 # Project Schedule:
 [Project Schedule Wiki](https://github.com/cu-ecen-aeld/final-project-JLDenn/wiki/Project-Schedule)
 
+# Readme
+[Readme for the project](https://github.com/cu-ecen-aeld/final-project-JLDenn/blob/main/readme.md)
+
 # Blockers
 Development on the Blue Gecko is currently on hold until I receive the I2C QR Code Scanners in the mail, which are due by 9 April.
 
