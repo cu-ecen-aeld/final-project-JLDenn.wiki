@@ -20,11 +20,10 @@ The BLE scanner (Developed on the Blue Gecko dev board) will:
 * Wait for another ~5 seconds for another tool scan
 * Return to sleep.
 
-As a fallback, I can simulate the BLE scanner functionality using Silicon Labs SI Connect app, so if my scanner project in my other class doesn't end up working (I don't expect I'll have an issue with it, I am LOVING that class, and I'm doing very well), I can still validate the tool control Pi system by using an emulated scanner.
-
 ![Tool Inventory Ctrl Dia](https://github.com/user-attachments/assets/0643f3b8-dd09-44f5-b09b-717819999939)
 
-The management computer will connect to the Pi over Ethernet using, initially, a telnet connection (to the aesdsocket style application) to provide BLE pairing control. Then I plan to include a web server (uhttp) to provide the inventory control interface to allow for adding/removing/editing tool information. 
+Edit: (I removed the early development telnet connection plan because I got the uhttp server working already)
+The management computer will connect to the Pi over Ethernet using a web interface hosted by the uhttp server to provide the inventory control interface to allow for adding/removing/editing tool information. 
 
 # Target Build System
 I will be using Buildroot to develop a firmware image for a Raspberry Pi4.
@@ -36,13 +35,14 @@ I will be using Buildroot to develop a firmware image for a Raspberry Pi4.
 # Previous Content
 * I will possibly be using the code I developed for assignment 6 (the aesdsocket application) to provide remote management of the tool inventories.
 * I will also make use of assignment 5's Buildroot configurations to build my image. 
+* I will also use a CSV library to read in CSV file data holding the tool information (https://github.com/rgamble/libcsv)
 
-This project will not directly include any other previous team's AESD project content, and will be started from essentially ground zero on that front. I looked through other project's use of BLE, and their implementations didn't support what I'm trying to do.
+This project will not directly include any other previous team's AESD project content, and will be started from essentially ground zero on that front.
 
 # New Content
 * This project will require the development of a simple database type storage system that will allow state and content updates and searches so I can properly manage the inventory of the toolboxes. 
 * It will also require a web server to provide a user interface for tool management.
-* I will need to develop bluetooth connect and pair logic
+* I will need to develop Bluetooth connect and pair logic
 
 # Shared Material
 I will be connecting my Pi4 to a Blue Gecko dev board where the QR Code tool scanner will be developed. This development effort is ongoing for my final project in my IoTEF class (ECEN5823)
@@ -62,5 +62,5 @@ Justin Denning is the sole member of this development team.
 [Readme for the project](https://github.com/cu-ecen-aeld/final-project-JLDenn/blob/main/readme.md)
 
 # Blockers
-Development on the Blue Gecko is currently on hold until I receive the I2C QR Code Scanners in the mail, which are due by 9 April.
-
+<del>Development on the Blue Gecko is currently on hold until I receive the I2C QR Code Scanners in the mail, which are due by 9 April.</del>
+Edit: I received the I2C QR code scanner, and fully integrated it into the Blue Gecko. I got the BLE scanner fully working and am now working on smoothing out the integration with the buildroot build on the Pi. 
