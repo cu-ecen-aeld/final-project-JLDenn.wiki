@@ -22,7 +22,7 @@ The BLE scanner (Developed on the Blue Gecko dev board) will:
 
 <img src="https://github.com/user-attachments/assets/7243d48b-0d71-4bd1-b52a-8913ca978512" width="400">
 
-
+## System Block Diagram
 ![Tool Inventory Ctrl Dia](https://github.com/user-attachments/assets/0643f3b8-dd09-44f5-b09b-717819999939)
 
 Edit: (I removed the early development telnet connection plan because I got the uhttp server working already)
