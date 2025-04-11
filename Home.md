@@ -19,6 +19,8 @@ The BLE scanner (Developed on the Blue Gecko dev board) will:
 * Display the feedback from the central with the total number of tools currently checked out of the toolbox.
 * Wait for another ~5 seconds for another tool scan
 * Return to sleep.
+![Scanner](https://github.com/user-attachments/assets/7243d48b-0d71-4bd1-b52a-8913ca978512 | width=100)
+
 
 ![Tool Inventory Ctrl Dia](https://github.com/user-attachments/assets/0643f3b8-dd09-44f5-b09b-717819999939)
 
