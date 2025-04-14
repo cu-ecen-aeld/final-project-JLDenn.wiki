@@ -34,6 +34,9 @@ The management computer will connect to the Pi over Ethernet using a web interfa
 # Target Build System
 I will be using Buildroot to develop a firmware image for a Raspberry Pi4.
 
+# Hardware Platform
+This project will be developed and tested on a Raspberry Pi 4B, and will make use of the integrated Bluetooth radio and Ethernet connection to perform all specified functions. 
+
 # Open Source Projects Use
 * I plan to use the [Bluez Protocol Stack](https://www.bluez.org/) to help with the Raspberry Pi BLE interface to the scanner
 * I plan to use uhttp web service as my web interface.
