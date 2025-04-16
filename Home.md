@@ -10,8 +10,7 @@ The controller (Raspberry Pi4) will:
 * There will be a way for the scanner to request an "end of day" report with the number of tools are checked out of that toolbox and would include the name of one of those tools to aid in locating it.
 * The pi will also provide a summary web page that shows all tools signed out of any toolbox. 
 
-<img src="https://github.com/user-attachments/assets/ca6f276d-a354-4cb7-af6b-aeaa52df895f" width="400">
-
+<img src="https://github.com/user-attachments/assets/eb21622b-d456-4980-a6f6-0543337d89b3" width="400">
 
 
 The BLE scanner (Developed on the Blue Gecko dev board) will:
