@@ -70,5 +70,5 @@ Justin Denning is the sole member of this development team.
 [Readme for the project](https://github.com/cu-ecen-aeld/final-project-JLDenn/blob/main/readme.md)
 
 # Blockers
-<del>Development on the Blue Gecko is currently on hold until I receive the I2C QR Code Scanners in the mail, which are due by 9 April.</del>
-Edit: I received the I2C QR code scanner, and fully integrated it into the Blue Gecko. I got the BLE scanner fully working and am now working on smoothing out the integration with the buildroot build on the Pi. 
+<del>Development on the Blue Gecko is currently on hold until I receive the I2C QR Code Scanners in the mail, which are due by 9 April.
+Edit: I received the I2C QR code scanner, and fully integrated it into the Blue Gecko. I got the BLE scanner fully working and am now working on smoothing out the integration with the buildroot build on the Pi. </del>
