@@ -20,5 +20,5 @@ Please use these status icons for the status column:
 | Sprint 1     | ✔️   | Justin | [Get a web server running on the image](https://github.com/cu-ecen-aeld/final-project-JLDenn/issues/3) |
 | Sprint 1     | ✔️   | Justin | [Trigger a connect/pair sequence over the Ethernet](https://github.com/cu-ecen-aeld/final-project-JLDenn/issues/4) |
 | Sprint 2     | ✔️   | Justin | [Provide add/remove/update support for database edits via web page](https://github.com/cu-ecen-aeld/final-project-JLDenn/issues/5) |
-| Sprint 2     | :x:  | Justin | [Provide BT daemon logging support](https://github.com/cu-ecen-aeld/final-project-JLDenn/issues/6) |
+| Sprint 2     | ✔️   | Justin | [Provide BT daemon logging support](https://github.com/cu-ecen-aeld/final-project-JLDenn/issues/6) |
 
