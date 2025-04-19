@@ -22,5 +22,5 @@ Please use these status icons for the status column:
 | Sprint 2     | ✔️   | Justin | [Provide add/remove/update support for database edits via web page](https://github.com/cu-ecen-aeld/final-project-JLDenn/issues/5) |
 | Sprint 2     | ✔️   | Justin | [Provide BT daemon logging support](https://github.com/cu-ecen-aeld/final-project-JLDenn/issues/6) |
 | Sprint 3  | ➕  | Justin | [Create demo video](https://github.com/cu-ecen-aeld/final-project-JLDenn/issues/7) |
-| Sprint 3  | :x: | Justin | [Attempt to develop binary BLE connect/pair code](https://github.com/cu-ecen-aeld/final-project-JLDenn/issues/8)
+| Sprint 3  | :x: | Justin | [Develop binary BLE connect/pair code](https://github.com/cu-ecen-aeld/final-project-JLDenn/issues/8)
 
