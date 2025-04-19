@@ -4,11 +4,11 @@
 # Project Overview
 I will be making a toolbox inventory system controller device using buildroot on a Raspberry Pi4. I'm building a Bluetooth LE QR code scanner in my IoTEF (ECEN 5823) class that will act as a toolbox mounted QR scanner to scan in/out tools with QR codes on them as they are replaced/removed from a toolbox. I see this system possibly being used in an aircraft maintenance hanger or auto mechanic shop where tool control is very important. 
 
-I plan to make the BLE central unit with a buildroot image running on the Pi4, where my application will make use of the Bluez project to pair the BLE QR code scanner and the Pi, which will act as a local database that maintains the toolbox inventory internally and provides a user interface (likely a basic web page) to add/update/remove tools from the toolboxes. The eventual final concept being one Pi could connect to all of the toolboxes and maintain all of their inventories, and provide a central point to query for missing tools for all toolboxes.
+I plan to make the BLE central unit with a buildroot image running on the Pi4, where my application will make use of the Bluez project to pair the BLE QR code scanner and the Pi, which will act as a local database that maintains the toolbox inventory internally and provides a user interface web page to add/update/remove tools from the toolbox's inventory. The eventual final concept being one Pi could connect to all of the toolboxes in a garage and maintain all of their inventories, and provide a central point to query for missing tools for all toolboxes.
 
 The controller (Raspberry Pi4) will:
 * Initially connect and pair with the BLE scanner (this will require user interaction during initial bring-up with fresh firmware)
-* It will provide a way for users to add/update/remove tools in the database (likely web interface). Entries will contain the tool QR code, the toolbox ID it will be kept in, a tool name, and the current checked in/out state.
+* It will provide a way for users to add/update/remove tools in the database via web interface. Entries will contain the tool QR code, the toolbox ID it will be kept in, a tool name, and the current checked in/out state.
 * Every time the scanner sends a check-in/out indication, the database will be updated and the Pi will respond with the latest number of tools currently removed from that toolbox so the scanner can display the outstanding tool count on its display.
 * There will be a way for the scanner to request an "end of day" report with the number of tools are checked out of that toolbox and would include the name of one of those tools to aid in locating it.
 * The pi will also provide a summary web page that shows all tools signed out of any toolbox. 
@@ -30,7 +30,6 @@ The BLE scanner (Developed on the Blue Gecko dev board) will:
 ## System Block Diagram
 ![Tool Inventory Ctrl Dia](https://github.com/user-attachments/assets/0643f3b8-dd09-44f5-b09b-717819999939)
 
-Edit: (I removed the early development telnet connection plan because I got the uhttp server working already)
 The management computer will connect to the Pi over Ethernet using a web interface hosted by the uhttp server to provide the inventory control interface to allow for adding/removing/editing tool information. 
 
 # Target Build System
@@ -42,11 +41,10 @@ This project will be developed and tested on a Raspberry Pi 4B, and will make us
 # Open Source Projects Use
 * I plan to use the [Bluez Protocol Stack](https://www.bluez.org/) to help with the Raspberry Pi BLE interface to the scanner
 * I plan to use uhttp web service as my web interface.
+* I will also use a CSV library to read in CSV file data holding the tool information (https://github.com/rgamble/libcsv)
 
 # Previous Content
-* I will possibly be using the code I developed for assignment 6 (the aesdsocket application) to provide remote management of the tool inventories.
-* I will also make use of assignment 5's Buildroot configurations to build my image. 
-* I will also use a CSV library to read in CSV file data holding the tool information (https://github.com/rgamble/libcsv)
+* I will make use of assignment 5's Buildroot configurations to build my image. 
 
 This project will not directly include any other previous team's AESD project content, and will be started from essentially ground zero on that front.
 
