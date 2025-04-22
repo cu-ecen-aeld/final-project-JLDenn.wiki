@@ -1,3 +1,0 @@
-## Not Used...
-See [Project Table here](https://github.com/users/JLDenn/projects/1/views/1?groupedBy%5BcolumnId%5D=186386649)
-
