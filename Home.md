@@ -65,7 +65,7 @@ Justin Denning is the sole member of this development team.
 - The implementation code repo: [this repo](https://github.com/cu-ecen-aeld/final-project-JLDenn)
 
 # Project Schedule:
-[Project Schedule Wiki](https://github.com/cu-ecen-aeld/final-project-JLDenn/wiki/Project-Schedule)
+[Project Schedule Table](https://github.com/users/JLDenn/projects/1/views/1?groupedBy%5BcolumnId%5D=186386649)
 
 # Readme
 [Readme for the project](https://github.com/cu-ecen-aeld/final-project-JLDenn/blob/main/readme.md)
