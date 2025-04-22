@@ -1,5 +1,5 @@
 # Demo Video
-[![image](https://github.com/user-attachments/assets/ec106e96-9d99-4134-8a06-5ab551e8504d)](https://hijaxdesigns.com/static/inventory_demo_aeld_web.mp4)
+[[![image](https://github.com/user-attachments/assets/ec106e96-9d99-4134-8a06-5ab551e8504d)](https://hijaxdesigns.com/static/inventory_demo_aeld_web.mp4)](https://github.com/cu-ecen-aeld/final-project-JLDenn/wiki/Justin's-Final-Project-Demo)
 
 # Project Overview
 I will be making a toolbox inventory system controller device using buildroot on a Raspberry Pi4. I'm building a Bluetooth LE QR code scanner in my IoTEF (ECEN 5823) class that will act as a toolbox mounted QR scanner to scan in/out tools with QR codes on them as they are replaced/removed from a toolbox. I see this system possibly being used in an aircraft maintenance hanger or auto mechanic shop where tool control is very important. 
