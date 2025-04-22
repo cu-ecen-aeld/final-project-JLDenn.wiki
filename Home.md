@@ -1,4 +1,4 @@
-# Demo Video
+# Student Video Demo
 [Demo Video Page](https://github.com/cu-ecen-aeld/final-project-JLDenn/wiki/Justin's-Final-Project-Demo)
 
 # Project Overview
