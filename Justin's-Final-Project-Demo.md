@@ -27,6 +27,7 @@ See video below...
 * Learning how bluetoothctl and gatttool CLI applications worked so I could properly connect to and control a BLE server required quite a bit of experimentation and research.
 * I used Expect scripts to interact with the CLI versions of bluetoothctl and gatttool since they don't support all of their functions in pure command line calls. I hadn't ever used expect scripts before (nor did I now they existed), so learning the syntax and available capabilities for that language took some time as well.
 * CGI scripts were also a challenge to use since I've never used that form of web programming before. But to maintain a more simple image for the Pi, I wanted to learn how to create simple server side processing for web requests via cgi scripting. This took some time to figure out how to pass data from the page request to the script and back again.
+* I attempted to create a binary written in c to perform the Bluetooth actions (connect, pair and transfer data), but I ran into issues trying to find documentation or example code for how to integrate a custom application with the bluez source. I believe I could still get it done, but I ran out of time and never got past the ability to perform a scan for BLE devices and printing the results to the screen.
 
 # Lessons Learned
 * I'm very grateful to have learned how to create a fully functional Linux build for an embedded system. I've been wanting to learn that "simple" process for some time now.
