@@ -1,8 +1,8 @@
 # Overview
 
-My (Justin's) final project is a toolbox inventory system that has a low power Bluetooth LE QR code scanner mounted on a toolbox along with a central device built from a Raspberry Pi 4B running a buildroot image that connects to the BLE scanner and provides a web interface for tool inventory control and status updates. 
+My (Justin's) final project is a toolbox inventory system that consists of a low power Bluetooth LE QR code scanner mounted on a toolbox along with a central device built from a Raspberry Pi 4B running a buildroot image that connects to the BLE scanner and provides a web interface for tool inventory control and status updates. 
 
-As I did this project as an individual and had no teammates, I was responsible for all aspects of this project. Including the buildroot Raspberry Pi image and the QR code toolbox mounted scanner firmware (developed for one of my other classes)
+Since I did this project as an individual and had no teammates. I was responsible for all aspects of this project, Including the buildroot Raspberry Pi image and the QR code toolbox mounted scanner firmware (developed for one of my other classes)
 
 # Video Outline
 
