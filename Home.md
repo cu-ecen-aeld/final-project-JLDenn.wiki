@@ -62,7 +62,7 @@ Justin Denning is the sole member of this development team.
 
 # Project Source Repos:
 - The buildroot repo: [Assignment 5 Repo](https://github.com/cu-ecen-aeld/assignment-5-JLDenn)
-- The implementation code repo: [this repo](https://github.com/cu-ecen-aeld/final-project-JLDenn)
+- The implementation code repo: [This Repo](https://github.com/cu-ecen-aeld/final-project-JLDenn)
 
 # Project Schedule:
 [Project Schedule Table](https://github.com/users/JLDenn/projects/1/views/1?groupedBy%5BcolumnId%5D=186386649)
