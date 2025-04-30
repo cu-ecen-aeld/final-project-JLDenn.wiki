@@ -6,7 +6,7 @@ For this project I built a toolbox inventory system controller device using buil
 
 I made the BLE central unit with a buildroot image running on the Pi4, where my application makes use of the Bluez project to pair the BLE QR code scanner and the Pi, which acts as a local database that maintains the toolbox inventory internally and provides a user interface web page to add/update/remove tools from the toolbox's inventory. The eventual final concept would allow one Pi to connect to all of the toolboxes in a garage and maintain all of their inventories, and provide a central point to query for missing tools for all toolboxes.
 
-The controller (Raspberry Pi4):
+## The controller (Raspberry Pi4):
 * Initially connects and pairs with the BLE scanner (this requires user interaction during initial bring-up with fresh firmware)
 * It provides a way for users to add/update/remove tools in the database via web interface. Entries contain the tool QR code, the toolbox ID it will be kept in, a tool name, and the current checked in/out state.
 * Every time the scanner sends a check-in/out indication, the database is updated and the Pi responds with the latest number of tools currently removed from that toolbox so the scanner can display the outstanding tool count on its display.
@@ -16,7 +16,7 @@ The controller (Raspberry Pi4):
 <img src="https://github.com/user-attachments/assets/eb21622b-d456-4980-a6f6-0543337d89b3" width="400">
 
 
-The BLE scanner (Developed on the Blue Gecko dev board):
+## The BLE scanner (Developed on the Blue Gecko dev board):
 * Sleeps until one of two buttons are pressed. 
 * On button press, the scanner wakes up and accept either a CHECK-IN or CHECK-OUT scan (depending on the button)
 * For ~5 seconds wait for a QR code scan using the QR Scanner I integrated (https://www.sparkfun.com/useful-sensors-tiny-code-reader.html)
