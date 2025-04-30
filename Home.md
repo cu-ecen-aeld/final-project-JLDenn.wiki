@@ -32,6 +32,10 @@ I made the BLE central unit with a buildroot image running on the Pi4, where my 
 
 The management computer connects to the Pi over Ethernet using a web interface hosted by the uhttp server providing the inventory control interface to allow for adding/removing/editing tool information. 
 
+## Software Flow Diagram
+![Pi SW flow chart](https://github.com/user-attachments/assets/cb6b3732-44fb-4339-9695-b581b3ca7879)
+
+
 # Target Build System
 I used Buildroot to develop a firmware image for a Raspberry Pi4.
 
