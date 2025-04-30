@@ -44,7 +44,7 @@ This project was developed and tested on a Raspberry Pi 4B, and makes use of the
 * I also used a CSV library to read in CSV file data holding the tool information (https://github.com/rgamble/libcsv)
 
 # Previous Content
-* I made use of assignment 5's Buildroot configurations to build my image. 
+* I made use of assignment 5's Buildroot setup as a starting point to build my image. 
 
 This project did not directly include any other previous team's AESD project content, and was started from essentially ground zero on that front.
 
